@@ -1,0 +1,470 @@
+[
+    {
+        "type": "Historical Timeline + Logic",
+        "question": "If the French Revolution started 13 years after the American Declaration of Independence, and Napoleon became Emperor exactly 15 years after the French Revolution began, in what year did Napoleon become Emperor?"
+    },
+    {
+        "type": "Information Synthesis + Comparison",
+        "question": "Which country has a larger population: the one with the world's longest coastline, or the one that produces the most coffee? Name both countries."
+    },
+    {
+        "type": "Multi-Step Calculation + Unit Conversion",
+        "question": "A car travels at 72 km/h for 45 minutes, then at 90 km/h for 1.5 hours. What's the total distance covered in miles? (1 mile ≈ 1.6 km)"
+    },
+    {
+        "type": "Logical Deduction + Categorization",
+        "question": "Three animals are a mammal, a bird, and a reptile. One lays eggs and flies, one is cold-blooded and has scales, and one nurses its young but cannot fly. If the penguin is not the reptile, which animal is which type?"
+    },
+    {
+        "type": "Research + Calculation",
+        "question": "How many years passed between the publication of Darwin's 'Origin of Species' and the discovery of DNA's double helix structure?"
+    },
+    {
+        "type": "Geographic Reasoning + Information Retrieval",
+        "question": "If you flew directly south from Detroit, Michigan, what's the first country you'd reach that's NOT the United States?"
+    },
+    {
+        "type": "Pattern Recognition + Arithmetic",
+        "question": "In a sequence: 2, 6, 12, 20, 30... What is the 10th term, and what's the rule?"
+    },
+    {
+        "type": "Constraint Satisfaction + Logic",
+        "question": "Four people (A, B, C, D) finish a race. A finishes before B but after C. D doesn't finish last. B finishes third. What's the finishing order?"
+    },
+    {
+        "type": "Probability + Reasoning",
+        "question": "A bag has 3 red balls and 2 blue balls. You draw 2 balls without replacement. What's the probability both are red?"
+    },
+    {
+        "type": "Cross-Domain Knowledge + Inference",
+        "question": "The author of '1984' shares his pen name's first name with a famous saint's day in April, and his last name with a common surname. His real surname is the same as a famous economist's first name. What was his real full name?"
+    },
+    {
+        "type": "Historical Timeline + Logic",
+        "question": "If World War II ended in 1945 and the Cold War officially began 2 years later, how many years after the end of World War II did the Cuban Missile Crisis occur in 1962?"
+    },
+    {
+        "type": "Information Synthesis + Comparison",
+        "question": "Between the country with the highest number of UNESCO World Heritage Sites and the country with the largest land area, which has the larger population, and what are the two countries?"
+    },
+    {
+        "type": "Multi-Step Calculation + Unit Conversion",
+        "question": "A water tank fills at 12 liters per minute for 2.5 hours. How many gallons is that total, if 1 gallon ≈ 3.785 liters?"
+    },
+    {
+        "type": "Logical Deduction + Categorization",
+        "question": "Three objects are made of wood, metal, and plastic. One floats, one conducts electricity, and one melts when heated. The toy boat is not made of plastic. Which object is made of which material?"
+    },
+    {
+        "type": "Research + Calculation",
+        "question": "How many years passed between the Wright brothers' first flight in 1903 and the first human landing on the Moon in 1969?"
+    },
+    {
+        "type": "Geographic Reasoning + Information Retrieval",
+        "question": "If you travel straight west from Portugal across the Atlantic Ocean, what is the first country you reach?"
+    },
+    {
+        "type": "Pattern Recognition + Arithmetic",
+        "question": "Given the pattern 1, 4, 9, 16, 25... What is the 15th term, and what pattern does it follow?"
+    },
+    {
+        "type": "Constraint Satisfaction + Logic",
+        "question": "Five books (A, B, C, D, E) are on a shelf. A is left of C, C is right of D, B is not at either end, and E is immediately left of D. What's the order from left to right?"
+    },
+    {
+        "type": "Probability + Reasoning",
+        "question": "You roll two six-sided dice. What is the probability the sum is either 7 or 11?"
+    },
+    {
+        "type": "Cross-Domain Knowledge + Inference",
+        "question": "A scientist won a Nobel Prize for discovering penicillin; his last name is shared with a Bond actor’s first name. Who is he?"
+    },
+    {
+        "type": "Historical Timeline + Logic",
+        "question": "If the Roman Empire fell in 476 CE and the Renaissance began around 1300 CE, how many centuries passed between the two events?"
+    },
+    {
+        "type": "Information Synthesis + Comparison",
+        "question": "Which is larger: the GDP of the country with the most oil reserves, or the GDP of the country with the highest population? Name both countries."
+    },
+    {
+        "type": "Multi-Step Calculation + Unit Conversion",
+        "question": "A cyclist rides 18 miles in the morning and 22 miles in the afternoon. How many kilometers did they travel in total? (1 mile ≈ 1.6 km)"
+    },
+    {
+        "type": "Logical Deduction + Categorization",
+        "question": "Three friends each like a different fruit: apples, bananas, and cherries. One is allergic to cherries, one hates bananas, and one only eats red fruits. If Laura hates bananas and Sam is allergic to cherries, who likes which fruit?"
+    },
+    {
+        "type": "Research + Calculation",
+        "question": "How many years passed between the fall of Constantinople in 1453 and the founding of the United Nations in 1945?"
+    },
+    {
+        "type": "Geographic Reasoning + Information Retrieval",
+        "question": "If you start in Cairo and travel due east, what is the first country you would enter after leaving Egypt?"
+    },
+    {
+        "type": "Pattern Recognition + Arithmetic",
+        "question": "In the sequence 3, 7, 13, 21, 31... what is the 12th term, and what is the rule?"
+    },
+    {
+        "type": "Constraint Satisfaction + Logic",
+        "question": "Three siblings—Alex, Jamie, and Riley—are 5, 8, and 12 years old. Jamie is older than Alex but younger than Riley. Assign each sibling their correct age."
+    },
+    {
+        "type": "Probability + Reasoning",
+        "question": "A box contains 5 green marbles, 3 yellow, and 2 black. If one marble is drawn at random, what is the probability it is not green?"
+    },
+    {
+        "type": "Cross-Domain Knowledge + Inference",
+        "question": "A painter shares his last name with the scientist who proposed the theory of relativity. The painter was famous for cubism. What is his full name?"
+    },
+    {
+        "type": "Logical + Process Explanation",
+        "question": "Explain how a government creates an annual budget."
+    },
+    {
+        "type": "Stoichiometry + Multi-Step Calculation",
+        "question": "Calculate how much water is produced when 10 g of hydrogen reacts with oxygen."
+    },
+    {
+        "type": "Climate Data Analysis + Programming",
+        "question": "Using publicly available climate datasets, determine whether the average global temperature increased more from 1980–2000 or from 2000–2020, and compute the numerical differences for both periods."
+    },
+    {
+        "type": "Astronomy Facts + Orbital Speed Calculation",
+        "question": "Retrieve the orbital periods and distances of Jupiter and Saturn, then calculate which planet has the higher average orbital speed in km/s."
+    },
+    {
+        "type": "Economic Data Retrieval + Statistical Computation",
+        "question": "Using World Bank data, calculate the average annual GDP growth for India from 2000 to 2020 and compare it to China over the same period."
+    },
+    {
+        "type": "Demographic Data + Programming Aggregation",
+        "question": "Collect the population and median age for the 10 largest U.S. cities from the latest census, then write a program to compute the population-weighted average age."
+    },
+    {
+        "type": "Chemical Data Lookup + Stoichiometric Calculation",
+        "question": "Retrieve the molar masses of H2SO4 and NaOH, then compute how many grams of NaOH are required to neutralize 50 grams of H2SO4."
+    },
+    {
+        "type": "Geospatial Data Retrieval + Distance Computation",
+        "question": "Find the latitude and longitude of Tokyo, Sydney, and Singapore, then programmatically compute pairwise great-circle distances to determine which two cities are closest."
+    },
+    {
+        "type": "Financial Data Retrieval + Investment Simulation",
+        "question": "Retrieve the historical daily closing prices of Apple (AAPL) for the past 5 years and simulate a monthly dollar-cost-averaging strategy to determine its current value."
+    },
+    {
+        "type": "Sports Statistics + Data Processing",
+        "question": "Collect FIFA World Cup match results from the last 20 years and compute which national team has the highest average goal differential."
+    },
+    {
+        "type": "Health Data Retrieval + Predictive Modeling",
+        "question": "Using CDC influenza hospitalization data from 2000–2020, fit a linear regression model and predict the expected hospitalization rate for 2025."
+    },
+    {
+        "type": "Geographic Coordinates + Optimization Programming",
+        "question": "Retrieve the coordinates of the five busiest international airports in the world, then write code to compute the shortest route visiting each one exactly once."
+    },
+    {
+        "type": "Historical Calculation + Programming Logic",
+        "question": "Calculate the total number of days that passed between the signing of the Magna Carta (June 15, 1215) and the signing of the US Declaration of Independence (July 4, 1776), accounting for the calendar change from Julian to Gregorian in 1582."
+    },
+    {
+        "type": "Geospatial Calculation + Research",
+        "question": "If you flew directly from the capital of the country with the longest coastline to the capital of the most populous landlocked country, what would be the approximate flight distance in kilometers? Name both capitals."
+    },
+    {
+        "type": "Economic Data + Statistical Analysis",
+        "question": "Find the three countries with the highest GDP per capita in Asia. Calculate the average GDP per capita of these three countries and determine what percentage this average is of the United States' GDP per capita."
+    },
+    {
+        "type": "Astronomical Calculation + Physics",
+        "question": "Calculate how many times light from the Sun could travel to Neptune and back during the time it takes Earth to complete one full orbit around the Sun. Neptune is approximately 4.5 billion km from the Sun."
+    },
+    {
+        "type": "Demographic Research + Probability",
+        "question": "If you randomly selected one person from each of the five most populous countries in the world, what is the probability that at least one of them speaks English as their primary language? List the countries and their approximate English-speaking percentages."
+    },
+    {
+        "type": "Chemical Calculation + Research",
+        "question": "The element with atomic number 79 forms a cube with edge length 1 meter. Given its density, calculate how much this cube would weigh in kilograms and determine its current market value in USD."
+    },
+    {
+        "type": "Literary Timeline + Age Calculation",
+        "question": "Shakespeare wrote Hamlet around 1600. Jane Austen published Pride and Prejudice in 1813. If both authors lived to exactly the average life expectancy of English people in their respective centuries, how many total years did they live combined?"
+    },
+    {
+        "type": "Sports Statistics + Comparative Analysis",
+        "question": "Find the athletes who hold the world records for the 100m sprint (men), marathon (women), and 100m freestyle swimming (men). Calculate the average speed in km/h for each record and rank them."
+    },
+    {
+        "type": "Architectural Research + Geometric Calculation",
+        "question": "The Great Pyramid of Giza originally had a height of 146.5 meters and a square base with sides of 230.4 meters. Calculate its original volume in cubic meters and determine how many Olympic-sized swimming pools (2,500 cubic meters each) could fit inside it."
+    },
+    {
+        "type": "Musical Frequency + Mathematical Reasoning",
+        "question": "Middle C on a piano vibrates at 261.63 Hz. Using the equal temperament tuning system where each semitone multiplies frequency by the 12th root of 2, calculate the frequency of the note three octaves and five semitones above middle C."
+    },
+    {
+        "type": "Biological Data + Scaling Analysis",
+        "question": "An adult blue whale's heart weighs approximately 180 kg and beats 8-10 times per minute. A hummingbird's heart weighs about 2.5 grams and beats 1,200 times per minute. Calculate the heart-weight-to-beats-per-day ratio for both and compare them."
+    },
+    {
+        "type": "Political Geography + Combinatorial Logic",
+        "question": "How many different country pairs can be formed from the permanent members of the UN Security Council? If representatives from each pair need to meet for 2 hours, how many total hours of bilateral meetings would occur in one complete round?"
+    },
+    {
+        "type": "Linguistic Research + Statistical Calculation",
+        "question": "Identify the three most spoken languages in the world by number of native speakers. If you met 1000 random people from Earth's population, approximately how many would speak one of these three languages as their native tongue?"
+    },
+    {
+        "type": "Technological Timeline + Exponential Growth",
+        "question": "The transistor was invented in 1947. Moore's Law predicts transistor count doubles every 2 years. If a chip in 1971 had 2,300 transistors, how many doublings occurred by 2023, and what would the predicted transistor count be?"
+    },
+    {
+        "type": "Meteorological Data + Conversion Logic",
+        "question": "Find the highest recorded temperature on Earth (in Celsius) and the lowest (in Fahrenheit). Convert both to Kelvin and calculate the temperature range in Kelvin. In which locations did these extremes occur?"
+    },
+    {
+        "type": "Cinematic Research + Time Calculation",
+        "question": "The three highest-grossing films of all time had different runtime lengths. If you watched all three back-to-back with a 15-minute break between each, what would be the total time in hours and minutes? Name the films."
+    },
+    {
+        "type": "Geological Timeline + Proportional Reasoning",
+        "question": "Earth is approximately 4.54 billion years old. Humans (Homo sapiens) appeared roughly 300,000 years ago. If Earth's entire history were compressed into a 24-hour day, at what time (hour:minute:second) would humans first appear?"
+    },
+    {
+        "type": "Nobel Prize Research + Statistical Pattern",
+        "question": "Find the five countries with the most Nobel Prize winners in Physics. Calculate what percentage of all Physics Nobel Prizes these five countries represent, and determine the average number of prizes per country in this top five."
+    },
+    {
+        "type": "Cryptographic Logic + Historical Research",
+        "question": "The Enigma machine used in WWII had 3 rotors chosen from a set of 5, with each rotor having 26 positions, plus a plugboard with 10 pairs of letters swapped. Calculate the total number of possible initial configurations. In what year was Enigma first broken?"
+    },
+    {
+        "type": "Nutritional Research + Comparative Calculation",
+        "question": "Find the caloric content per 100g of the world's three most consumed staple grains (rice, wheat, corn). If a person needs 2000 calories per day, how many kilograms of each grain would they need to consume daily to meet this requirement eating only that grain?"
+    },
+    {
+        "type": "Historical Data + Multi-Step Calculation + Programming Logic",
+        "question": "Calculate the average number of years between each US presidential assassination (successful ones only). Then determine: if this average interval held constant, how many assassinations would be expected between 1900 and 2000?"
+    },
+    {
+        "type": "Astronomical Facts + Mathematical Reasoning + Unit Conversion",
+        "question": "If you could travel at the speed of the Parker Solar Probe (approximately 430,000 mph at its fastest), how many Earth years would it take to reach Proxima Centauri (4.24 light-years away)? Express your answer as a ratio comparing it to the current age of human civilization (approximately 12,000 years)."
+    },
+    {
+        "type": "Historical Data + Multi-Step Calculation + Programming Logic",
+        "question": "Calculate the average number of years between each US presidential assassination (successful ones only). Then determine: if this average interval held constant, how many assassinations would be expected between 1900 and 2000?"
+    },
+    {
+        "type": "Astronomical Facts + Mathematical Reasoning + Unit Conversion",
+        "question": "If you could travel at the speed of the Parker Solar Probe (approximately 430,000 mph at its fastest), how many Earth years would it take to reach Proxima Centauri (4.24 light-years away)? Express your answer as a ratio comparing it to the current age of human civilization (approximately 12,000 years)."
+    },
+    {
+        "type": "Multi-Fact Lookup + Programming + Logic",
+        "question": "Write a program to find all US presidents who served during leap years divisible by 20. Then determine which of these presidents died in office and calculate the average age at death for this subset."
+    },
+    {
+        "type": "Geographic Data + Programming + Inference",
+        "question": "Create a script that lists all countries bordering the Mediterranean Sea, calculates their combined population, then determines what percentage of the world's population this represents. Which continent contributes the most to this percentage?"
+    },
+    {
+        "type": "Historical Data + Coding + Comparison",
+        "question": "Write a program to extract the founding years of the 10 oldest universities in the world. Calculate the average gap between consecutive foundings, then identify which century had the most university foundings from this list."
+    },
+    {
+        "type": "Chemical Data + Programming + Logical Deduction",
+        "question": "Create a script that finds all elements on the periodic table discovered in the 20th century, then filter for those with atomic numbers that are prime. What is the sum of their atomic masses, and which of these elements is radioactive with the shortest half-life?"
+    },
+    {
+        "type": "Sports Statistics + Coding + Analysis",
+        "question": "Write a program to identify all FIFA World Cup winners, calculate how many times each country won, then determine which winning country has the smallest current population per victory. What is that country's population-to-victory ratio?"
+    },
+    {
+        "type": "Astronomical Data + Programming + Mathematical Logic",
+        "question": "Create a script that lists all planets in our solar system with their orbital periods in Earth days. Calculate which two planets have orbital periods closest to a 2:3 resonance ratio, and determine how many degrees apart they would be after 10 Earth years."
+    },
+    {
+        "type": "Literary Research + Coding + Temporal Analysis",
+        "question": "Write a program to find all Shakespeare plays containing the word 'blood', count the occurrences in each, then determine if there's a correlation between word count and whether the play is a tragedy, comedy, or history. Which genre uses 'blood' most frequently per 1000 words?"
+    },
+    {
+        "type": "Economic Data + Programming + Proportional Reasoning",
+        "question": "Create a script that identifies the top 5 countries by nominal GDP and the top 5 by GDP per capita. Calculate how many countries appear in both lists, then determine what percentage of global GDP these overlapping countries represent."
+    },
+    {
+        "type": "Biological Classification + Coding + Pattern Recognition",
+        "question": "Write a program to list all venomous mammals, their average lifespans, and their continents of origin. Calculate which continent has the highest average lifespan for venomous mammals, and determine if there's a correlation between body mass and venom potency for this group."
+    },
+    {
+        "type": "Linguistic Data + Programming + Statistical Analysis",
+        "question": "Create a script that finds all languages with over 100 million native speakers, calculates their total number of phonemes, then determines which language family has the highest average phoneme count. What is the standard deviation of phoneme counts within this family?"
+    },
+    {
+        "type": "Algorithm Design + Logic",
+        "question": "Write a function that finds all prime numbers between 1 and N using the Sieve of Eratosthenes, then returns only those primes whose digits sum to a prime number. What would be the output for N=50?"
+    },
+    {
+        "type": "Data Structure + Pattern Recognition",
+        "question": "Implement a stack that tracks its minimum element in O(1) time. If you push [5, 2, 8, 1, 9, 3] in order and then pop twice, what should getMin() return?"
+    },
+    {
+        "type": "Recursive Logic + Mathematical Reasoning",
+        "question": "Create a recursive function that calculates the number of ways to climb N stairs if you can take 1, 2, or 3 steps at a time. How many ways exist for 7 stairs, and what famous sequence does this relate to?"
+    },
+    {
+        "type": "String Manipulation + Cryptographic Logic",
+        "question": "Write code to implement a Caesar cipher with a twist: vowels shift forward by 3, consonants shift backward by 2. What does 'HELLO WORLD' encode to?"
+    },
+    {
+        "type": "Graph Theory + Pathfinding",
+        "question": "Given a 5x5 grid where you can only move right or down, write a program to count all possible paths from top-left to bottom-right. If diagonal moves cost 2 points and straight moves cost 1, what's the minimum cost path?"
+    },
+    {
+        "type": "Binary Operations + Logic Puzzle",
+        "question": "Implement a function that swaps two integers without using a temporary variable, using only XOR operations. If A=25 and B=40, show the binary representation after each XOR step and explain why this works."
+    },
+    {
+        "type": "Dynamic Programming + Optimization",
+        "question": "Write code to solve the coin change problem: given coins [1, 5, 10, 25] and target amount 63 cents, find the minimum number of coins needed. What if you must use at least one of each coin type?"
+    },
+    {
+        "type": "Array Manipulation + Mathematical Deduction",
+        "question": "Create a function that rotates an NxN matrix 90 degrees clockwise in-place. If you apply this function 4 times to a matrix, then twice to its transpose, what transformation results?"
+    },
+    {
+        "type": "Sorting Algorithm + Complexity Analysis",
+        "question": "Implement a merge sort that counts the number of inversions in an array while sorting. For the array [8, 4, 2, 1], what's the inversion count, and how does this relate to how 'unsorted' the array is?"
+    },
+    {
+        "type": "Bitwise Logic + Combinatorics",
+        "question": "Write a program that generates all possible subsets of a set [A, B, C, D] using bit manipulation. How many subsets contain exactly 2 elements where at least one is a vowel?"
+    },
+    {
+        "type": "Mathematical Logic + Pattern Recognition",
+        "question": "A sequence starts: 2, 3, 5, 7, 11... If you take the 10th number in this sequence and multiply it by the number of letters in the country that hosted the 2016 Summer Olympics, what is the result?"
+    },
+    {
+        "type": "Programming Logic + Mathematical Reasoning",
+        "question": "In binary, the number 1010 equals 10 in decimal. If you write a function that converts the birth year of Alan Turing to binary, how many 1's appear in that binary representation?"
+    },
+    {
+        "type": "Historical Facts + Arithmetic",
+        "question": "Calculate the sum of: (number of U.S. presidents who were assassinated) × (number of sides on a hexagon) + (number of continents). What is the final value?"
+    },
+    {
+        "type": "Cryptographic Reasoning + World Knowledge",
+        "question": "If A=1, B=2, C=3... Z=26, what is the sum of the letter values in 'DNA'? Then multiply this by the number of bases in actual DNA. What's your answer?"
+    },
+    {
+        "type": "Time Calculation + Historical Events",
+        "question": "The first human moon landing was in 1969. If a person born that exact year invested $1000 at 5% annual compound interest, how much would they have on their 50th birthday? Round to the nearest dollar."
+    },
+    {
+        "type": "Logical Deduction + Geography",
+        "question": "Three capital cities form a triangle: Tokyo, Moscow, and Canberra. If you assign them coordinates based on their hemispheres (North=1, South=-1, East=1, West=-1), what is the sum of all their latitude hemisphere values?"
+    },
+    {
+        "type": "Code Logic + Prime Factorization",
+        "question": "Write the prime factorization of 84. Count the total number of prime factors (with repetition). If that count were an index in the Fibonacci sequence (starting 0, 1, 1, 2, 3, 5...), what Fibonacci number corresponds to that index?"
+    },
+    {
+        "type": "Scientific Constants + Calculation",
+        "question": "The speed of light is approximately 3×10^8 meters per second. If light travels from the Sun to Earth (150 million km), how many minutes does it take? Then multiply this by the number of planets in our solar system."
+    },
+    {
+        "type": "Chess Logic + Combinatorics",
+        "question": "On a standard chessboard, a knight starts at position (1,1). If it can only move in standard L-shapes, how many unique squares can it reach in exactly 2 moves? Then add the number of squares on a chessboard."
+    },
+    {
+        "type": "Literature + Modular Arithmetic",
+        "question": "Count the number of letters in 'SHERLOCK HOLMES' (no spaces). Divide this by the number of books in the original Harry Potter series. What is the remainder when using modulo operation?"
+    },
+    {
+        "type": "Temporal Logic + Deduction",
+        "question": "If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?"
+    },
+    {
+        "type": "Spatial Reasoning + Physics",
+        "question": "A man walks 1 mile south, 1 mile east, and 1 mile north, ending up exactly where he started. Where on Earth could he be standing?"
+    },
+    {
+        "type": "Mathematical Logic + Pattern Recognition",
+        "question": "In a room of 23 people, what is the probability that at least two people share the same birthday, and why is it counterintuitively high?"
+    },
+    {
+        "type": "Language Analysis + Historical Context",
+        "question": "What English word becomes shorter when you add two letters to it?"
+    },
+    {
+        "type": "Sequential Reasoning + Resource Management",
+        "question": "You have two hourglasses: one measures 7 minutes and another measures 4 minutes. How can you measure exactly 9 minutes using only these two hourglasses?"
+    },
+    {
+        "type": "Set Theory + Logical Elimination",
+        "question": "In a group of 100 students, 70 study French, 50 study Spanish, and 30 study both. How many students study neither French nor Spanish?"
+    },
+    {
+        "type": "Causal Inference + Scientific Method",
+        "question": "A farmer has 17 sheep, and all but 9 die. How many sheep are left, and what logical trap does this question set?"
+    },
+    {
+        "type": "Numerical Sequences + Abstract Thinking",
+        "question": "What comes next in this sequence and why: 1, 11, 21, 1211, 111221, 312211...?"
+    },
+    {
+        "type": "Probabilistic Reasoning + Game Theory",
+        "question": "Three prisoners are told that two will be executed and one will be freed. Prisoner A asks the guard which of the other two will be executed. Should the guard answer, and how does this affect Prisoner A's survival probability?"
+    },
+    {
+        "type": "Geometric Logic + Optimization",
+        "question": "You have a 3-liter jug and a 5-liter jug with no measurement markings. How can you measure exactly 4 liters of water using only these two jugs and an unlimited water supply?"
+    },
+    {
+        "type": "Multi-Step Geography + Mathematical Reasoning",
+        "question": "If you travel from the capital of the country with the longest coastline to the capital of the most populous country in Africa, passing through the city that hosted the 2012 Summer Olympics, how many continents would you cross?"
+    },
+    {
+        "type": "Historical Sequence + Logical Deduction",
+        "question": "Three US presidents were assassinated in office before JFK. If you arrange their last names alphabetically and take the middle one, which president's face appears on which denomination of US currency?"
+    },
+    {
+        "type": "Scientific Knowledge + Comparative Analysis",
+        "question": "The element with atomic number equal to the number of letters in 'astronomy' has how many more protons than the element that makes up most of Earth's atmosphere?"
+    },
+    {
+        "type": "Cultural Timeline + Mathematical Logic",
+        "question": "If Shakespeare was born in the same year that Michelangelo completed the Sistine Chapel ceiling, and he died exactly 400 years before 2016, what year did Leonardo da Vinci paint the Mona Lisa relative to Shakespeare's birth?"
+    },
+    {
+        "type": "Cross-Domain Pattern Recognition",
+        "question": "The chemical symbol for the element discovered by the Curies shares its first letter with the currency code of the country where IKEA was founded. What is this two-letter combination, and what do they stand for?"
+    },
+    {
+        "type": "Geographical Puzzle + Temporal Logic",
+        "question": "When it's noon on New Year's Day in the country with the earliest time zone, what date and approximate time is it in the US state that is furthest west?"
+    },
+    {
+        "type": "Literary Reference + Historical Connection",
+        "question": "George Orwell wrote a famous dystopian novel named after a year. In that actual year, which country launched the first module of a space station that would remain operational for 15 years?"
+    },
+    {
+        "type": "Numerical Deduction + World Knowledge",
+        "question": "If you add the number of stripes on the US flag to the number of stars on China's flag, then divide by the number of maple leaves on Canada's flag, what number do you get and how many UN Security Council permanent members does it equal?"
+    },
+    {
+        "type": "Sports Statistics + Logical Inference",
+        "question": "The country that has won the most FIFA World Cups has won it exactly twice as many times as the country whose capital is Buenos Aires. If a third country has won it exactly once more than Argentina, name all three countries in order of their total wins."
+    },
+    {
+        "type": "Astronomical Calculation + Comparative Reasoning",
+        "question": "If light from the Sun takes 8 minutes to reach Earth, and Neptune is 30 times farther from the Sun than Earth is, approximately how many hours does sunlight take to reach Neptune, and is this longer or shorter than a full work day?"
+    },
+    {
+        "type": "Multi-Step Logical Reasoning + Knowledge Retrieval",
+        "question": "A famous composer was born in the same year that the United States purchased a territory from France for $15 million. This composer later went deaf but continued composing. If he lived to be 56 years old and died in 1827, in what year did the Louisiana Purchase occur, and who was this composer?"
+    }
+]
